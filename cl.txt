@@ -2,6 +2,12 @@ Latest ROM Version: v4.2
 OS Version: Android 17
 Security Patch: November 1, 2026
 
+Date - 16/11/2026
+=================
+- Revamp Dialer app UI to modern Material Compose
+- Revamp Messaging app UI to modern Material Compose
+- Revamp System Updater app UI to modern Material Compose
+
 Date - 10/11/2026
 =================
 - Smoothen screen off udfps unlock animation and improved unlock speed 
