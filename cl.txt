@@ -2,6 +2,36 @@ Latest ROM Version: v4.2
 OS Version: Android 17
 Security Patch: November 1, 2026
 
+Date - 01/12/2026
+=================
+- Give feature of changing caller screen contact avatar view
+- Give feature of changing caller screen contact name label position
+- Screen refresh rate improvements for more smoothness and better battery in idle state refresh rate
+
+Date - 30/11/2026
+=================
+- Allow disabling 3s wait timer in screen recording
+- Prevent active media/music playing app being killed by aggressivestandbysleep
+- Refine Dialer UI (MD3, and contact icons)
+- Refine messaging app conversation icons
+
+Date - 29/11/2026
+=================
+- Revamp weather app UI and add support for Air Quality Index
+- Increase maximum screen brightness strength 
+
+Date - 28/11/2026
+=================
+- Add more three finger swipe / shake / quick tap navigation gestures
+- Allow navigation gestures to open custom app
+- Fix stale UI after partial screenshot
+
+Date - 27/11/2026
+=================
+- Fix issues with statusbar brightness control
+- Fix notification blur sticking for an instance till homescreen
+- Fix notifications flickering in pin/password screen
+
 Date - 16/11/2026
 =================
 - Revamp Dialer app UI to modern Material Compose
