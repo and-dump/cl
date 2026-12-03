@@ -1,12 +1,25 @@
-Latest ROM Version: v4.2
+Latest ROM Version: v4.3
 OS Version: Android 17
-Security Patch: November 1, 2026
+Security Patch: December 1, 2026
+
+Date - 04/12/2026
+=================
+- Bump version to v4.3
+- Merge December 2026 Security Patches
+
+Date - 03/12/2026
+=================
+- Bring back support for LHDC Bluetooth codec for supported devices
+- Open the calendar when tapping the shade header date
+- Fix NFC tile state for secondary users
 
 Date - 01/12/2026
 =================
 - Give feature of changing caller screen contact avatar view
 - Give feature of changing caller screen contact name label position
 - Screen refresh rate improvements for more smoothness and better battery in idle state refresh rate
+- Fix applock timeout settings
+- Allow locking Settings with app lock
 
 Date - 30/11/2026
 =================
