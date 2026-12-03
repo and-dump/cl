@@ -12,6 +12,7 @@ Date - 03/12/2026
 - Bring back support for LHDC Bluetooth codec for supported devices
 - Open the calendar when tapping the shade header date
 - Fix NFC tile state for secondary users
+- Fix pink screen issue in some games like FF Max and fix some games compatibility
 
 Date - 01/12/2026
 =================
